@@ -1,0 +1,567 @@
+2026-05-16 01:06:58 | DEBUG    | ingestion.edgar_client:40 — Fetching submissions: https://data.sec.gov/submissions/CIK0001067983.json
+2026-05-16 01:06:59 | INFO     | ingestion.edgar_client:168 — Found 1 13F filings for CIK 1067983 (requested 1)
+2026-05-16 01:06:59 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/0001193125-26-054580-index.htm
+2026-05-16 01:07:00 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_index: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/0001193125-26-054580-index.htm. Retrying in 2.0s...
+2026-05-16 01:07:02 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/0001193125-26-054580-index.htm
+2026-05-16 01:07:02 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_index: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/0001193125-26-054580-index.htm. Retrying in 4.0s...
+2026-05-16 01:07:06 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/0001193125-26-054580-index.htm
+2026-05-16 01:07:07 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_index: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/0001193125-26-054580-index.htm. Retrying in 6.0s...
+2026-05-16 01:07:07 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_index
+2026-05-16 01:08:08 | DEBUG    | ingestion.edgar_client:40 — Fetching submissions: https://data.sec.gov/submissions/CIK0001067983.json
+2026-05-16 01:08:09 | INFO     | ingestion.edgar_client:168 — Found 1 13F filings for CIK 1067983 (requested 1)
+2026-05-16 01:12:58 | DEBUG    | ingestion.edgar_client:40 — Fetching submissions: https://data.sec.gov/submissions/CIK0001067983.json
+2026-05-16 01:13:01 | INFO     | ingestion.edgar_client:170 — Found 1 13F filings for CIK 1067983 (requested 1)
+2026-05-16 01:13:01 | DEBUG    | ingestion.edgar_client:100 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/
+2026-05-16 01:13:02 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_index: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/. Retrying in 2.0s...
+2026-05-16 01:13:04 | DEBUG    | ingestion.edgar_client:100 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/
+2026-05-16 01:13:04 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_index: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/. Retrying in 4.0s...
+2026-05-16 01:13:08 | DEBUG    | ingestion.edgar_client:100 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/
+2026-05-16 01:13:08 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_index: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/. Retrying in 6.0s...
+2026-05-16 01:13:08 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_index
+2026-05-16 01:16:22 | DEBUG    | ingestion.edgar_client:40 — Fetching submissions: https://data.sec.gov/submissions/CIK0001067983.json
+2026-05-16 01:16:23 | INFO     | ingestion.edgar_client:170 — Found 1 13F filings for CIK 1067983 (requested 1)
+2026-05-16 01:16:23 | DEBUG    | ingestion.edgar_client:100 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/
+2026-05-16 01:16:24 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_index: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/. Retrying in 2.0s...
+2026-05-16 01:16:26 | DEBUG    | ingestion.edgar_client:100 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/
+2026-05-16 01:16:26 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_index: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/. Retrying in 4.0s...
+2026-05-16 01:16:30 | DEBUG    | ingestion.edgar_client:100 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/
+2026-05-16 01:16:30 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_index: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/. Retrying in 6.0s...
+2026-05-16 01:16:30 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_index
+2026-05-16 01:26:03 | DEBUG    | ingestion.edgar_client:40 — Fetching submissions: https://data.sec.gov/submissions/CIK0001067983.json
+2026-05-16 01:26:06 | INFO     | ingestion.edgar_client:170 — Found 1 13F filings for CIK 1067983 (requested 1)
+2026-05-16 01:26:06 | DEBUG    | ingestion.edgar_client:100 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/
+2026-05-16 01:26:07 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_index: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/. Retrying in 2.0s...
+2026-05-16 01:26:09 | DEBUG    | ingestion.edgar_client:100 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/
+2026-05-16 01:26:09 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_index: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/. Retrying in 4.0s...
+2026-05-16 01:26:13 | DEBUG    | ingestion.edgar_client:100 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/
+2026-05-16 01:26:14 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_index: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/. Retrying in 6.0s...
+2026-05-16 01:26:14 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_index
+2026-05-16 01:30:56 | DEBUG    | ingestion.edgar_client:40 — Fetching submissions: https://data.sec.gov/submissions/CIK0001067983.json
+2026-05-16 01:30:56 | INFO     | ingestion.edgar_client:169 — Found 1 13F filings for CIK 1067983 (requested 1)
+2026-05-16 01:30:56 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/0001193125-26-054580-index.htm
+2026-05-16 01:32:30 | INFO     | database.connection:48 — MySQL connection pool created — host: localhost, db: sec_intelligence
+2026-05-16 01:32:33 | INFO     | __main__:84 — ============================================================
+2026-05-16 01:32:33 | INFO     | __main__:85 — Starting ingestion for CIK: 1067983
+2026-05-16 01:32:33 | DEBUG    | ingestion.edgar_client:40 — Fetching submissions: https://data.sec.gov/submissions/CIK0001067983.json
+2026-05-16 01:32:34 | INFO     | __main__:93 — Fund already in DB: BERKSHIRE HATHAWAY INC (id=1)
+2026-05-16 01:32:34 | DEBUG    | ingestion.edgar_client:40 — Fetching submissions: https://data.sec.gov/submissions/CIK0001067983.json
+2026-05-16 01:32:35 | INFO     | ingestion.edgar_client:169 — Found 8 13F filings for CIK 1067983 (requested 8)
+2026-05-16 01:32:35 | INFO     | __main__:105 — Processing 8 13F filings for BERKSHIRE HATHAWAY INC
+2026-05-16 01:32:35 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/0001193125-26-054580-index.htm
+2026-05-16 01:32:35 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/primary_doc.xml
+2026-05-16 01:32:36 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/primary_doc.xml. Retrying in 2.0s...
+2026-05-16 01:32:38 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/primary_doc.xml
+2026-05-16 01:32:38 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/primary_doc.xml. Retrying in 4.0s...
+2026-05-16 01:32:42 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/primary_doc.xml
+2026-05-16 01:32:43 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/primary_doc.xml. Retrying in 6.0s...
+2026-05-16 01:32:43 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:32:43 | ERROR    | __main__:166 — Failed to process filing 0001193125-26-054580: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312526054580/primary_doc.xml
+2026-05-16 01:32:43 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312525282901/0001193125-25-282901-index.htm
+2026-05-16 01:32:43 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312525282901/primary_doc.xml
+2026-05-16 01:32:44 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312525282901/primary_doc.xml. Retrying in 2.0s...
+2026-05-16 01:32:46 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312525282901/primary_doc.xml
+2026-05-16 01:32:46 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312525282901/primary_doc.xml. Retrying in 4.0s...
+2026-05-16 01:32:50 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312525282901/primary_doc.xml
+2026-05-16 01:32:51 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312525282901/primary_doc.xml. Retrying in 6.0s...
+2026-05-16 01:32:51 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:32:51 | ERROR    | __main__:166 — Failed to process filing 0001193125-25-282901: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312525282901/primary_doc.xml
+2026-05-16 01:32:51 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000095012325008361/0000950123-25-008361-index.htm
+2026-05-16 01:32:51 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000095012325008361/primary_doc.xml
+2026-05-16 01:32:52 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000095012325008361/primary_doc.xml. Retrying in 2.0s...
+2026-05-16 01:32:54 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000095012325008361/primary_doc.xml
+2026-05-16 01:32:54 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000095012325008361/primary_doc.xml. Retrying in 4.0s...
+2026-05-16 01:32:58 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000095012325008361/primary_doc.xml
+2026-05-16 01:32:58 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000095012325008361/primary_doc.xml. Retrying in 6.0s...
+2026-05-16 01:32:58 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:32:58 | ERROR    | __main__:166 — Failed to process filing 0000950123-25-008361: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000095012325008361/primary_doc.xml
+2026-05-16 01:32:58 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000095012325008343/0000950123-25-008343-index.htm
+2026-05-16 01:32:59 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000095012325008343/primary_doc.xml
+2026-05-16 01:32:59 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000095012325008343/primary_doc.xml. Retrying in 2.0s...
+2026-05-16 01:33:01 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000095012325008343/primary_doc.xml
+2026-05-16 01:33:02 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000095012325008343/primary_doc.xml. Retrying in 4.0s...
+2026-05-16 01:33:06 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000095012325008343/primary_doc.xml
+2026-05-16 01:33:06 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000095012325008343/primary_doc.xml. Retrying in 6.0s...
+2026-05-16 01:33:06 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:33:06 | ERROR    | __main__:166 — Failed to process filing 0000950123-25-008343: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000095012325008343/primary_doc.xml
+2026-05-16 01:33:06 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000095012325005701/0000950123-25-005701-index.htm
+2026-05-16 01:33:07 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000095012325005701/primary_doc.xml
+2026-05-16 01:33:07 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000095012325005701/primary_doc.xml. Retrying in 2.0s...
+2026-05-16 01:33:09 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000095012325005701/primary_doc.xml
+2026-05-16 01:33:09 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000095012325005701/primary_doc.xml. Retrying in 4.0s...
+2026-05-16 01:33:13 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000095012325005701/primary_doc.xml
+2026-05-16 01:33:14 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000095012325005701/primary_doc.xml. Retrying in 6.0s...
+2026-05-16 01:33:14 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:33:14 | ERROR    | __main__:166 — Failed to process filing 0000950123-25-005701: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000095012325005701/primary_doc.xml
+2026-05-16 01:33:14 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000095012325002701/0000950123-25-002701-index.htm
+2026-05-16 01:33:15 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000095012325002701/primary_doc.xml
+2026-05-16 01:33:15 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000095012325002701/primary_doc.xml. Retrying in 2.0s...
+2026-05-16 01:33:17 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000095012325002701/primary_doc.xml
+2026-05-16 01:33:17 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000095012325002701/primary_doc.xml. Retrying in 4.0s...
+2026-05-16 01:33:21 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000095012325002701/primary_doc.xml
+2026-05-16 01:33:22 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000095012325002701/primary_doc.xml. Retrying in 6.0s...
+2026-05-16 01:33:22 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:33:22 | ERROR    | __main__:166 — Failed to process filing 0000950123-25-002701: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000095012325002701/primary_doc.xml
+2026-05-16 01:33:22 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000095012324011775/0000950123-24-011775-index.htm
+2026-05-16 01:33:22 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000095012324011775/primary_doc.xml
+2026-05-16 01:33:23 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000095012324011775/primary_doc.xml. Retrying in 2.0s...
+2026-05-16 01:33:25 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000095012324011775/primary_doc.xml
+2026-05-16 01:33:25 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000095012324011775/primary_doc.xml. Retrying in 4.0s...
+2026-05-16 01:33:29 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000095012324011775/primary_doc.xml
+2026-05-16 01:33:29 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000095012324011775/primary_doc.xml. Retrying in 6.0s...
+2026-05-16 01:33:29 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:33:29 | ERROR    | __main__:166 — Failed to process filing 0000950123-24-011775: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000095012324011775/primary_doc.xml
+2026-05-16 01:33:29 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000095012324008740/0000950123-24-008740-index.htm
+2026-05-16 01:33:30 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000095012324008740/primary_doc.xml
+2026-05-16 01:33:30 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000095012324008740/primary_doc.xml. Retrying in 2.0s...
+2026-05-16 01:33:32 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000095012324008740/primary_doc.xml
+2026-05-16 01:33:33 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000095012324008740/primary_doc.xml. Retrying in 4.0s...
+2026-05-16 01:33:37 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000095012324008740/primary_doc.xml
+2026-05-16 01:33:37 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000095012324008740/primary_doc.xml. Retrying in 6.0s...
+2026-05-16 01:33:37 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:33:37 | ERROR    | __main__:166 — Failed to process filing 0000950123-24-008740: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000095012324008740/primary_doc.xml
+2026-05-16 01:33:37 | DEBUG    | ingestion.edgar_client:40 — Fetching submissions: https://data.sec.gov/submissions/CIK0001067983.json
+2026-05-16 01:33:38 | INFO     | ingestion.edgar_client:200 — Found 20 13G/13D filings for CIK 1067983
+2026-05-16 01:33:38 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524265100/0001193125-24-265100-index.htm
+2026-05-16 01:33:39 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/315090/000119312524265100/d34884dsc13da.htm
+2026-05-16 01:33:39 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/315090/000119312524265100/d34884dsc13da.htm. Retrying in 2.0s...
+2026-05-16 01:33:41 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/315090/000119312524265100/d34884dsc13da.htm
+2026-05-16 01:33:41 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/315090/000119312524265100/d34884dsc13da.htm. Retrying in 4.0s...
+2026-05-16 01:33:45 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/315090/000119312524265100/d34884dsc13da.htm
+2026-05-16 01:33:46 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/315090/000119312524265100/d34884dsc13da.htm. Retrying in 6.0s...
+2026-05-16 01:33:46 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:33:46 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-265100: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/315090/000119312524265100/d34884dsc13da.htm
+2026-05-16 01:33:46 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524258561/0001193125-24-258561-index.htm
+2026-05-16 01:33:46 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/896159/000119312524258561/d49764dsc13g.htm
+2026-05-16 01:33:47 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/896159/000119312524258561/d49764dsc13g.htm. Retrying in 2.0s...
+2026-05-16 01:33:49 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/896159/000119312524258561/d49764dsc13g.htm
+2026-05-16 01:33:49 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/896159/000119312524258561/d49764dsc13g.htm. Retrying in 4.0s...
+2026-05-16 01:33:53 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/896159/000119312524258561/d49764dsc13g.htm
+2026-05-16 01:33:53 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/896159/000119312524258561/d49764dsc13g.htm. Retrying in 6.0s...
+2026-05-16 01:33:53 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:33:53 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-258561: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/896159/000119312524258561/d49764dsc13g.htm
+2026-05-16 01:33:53 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524258557/0001193125-24-258557-index.htm
+2026-05-16 01:33:54 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/70858/000119312524258557/d836532dsc13ga.htm
+2026-05-16 01:33:54 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/70858/000119312524258557/d836532dsc13ga.htm. Retrying in 2.0s...
+2026-05-16 01:33:56 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/70858/000119312524258557/d836532dsc13ga.htm
+2026-05-16 01:33:57 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/70858/000119312524258557/d836532dsc13ga.htm. Retrying in 4.0s...
+2026-05-16 01:34:01 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/70858/000119312524258557/d836532dsc13ga.htm
+2026-05-16 01:34:01 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/70858/000119312524258557/d836532dsc13ga.htm. Retrying in 6.0s...
+2026-05-16 01:34:01 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:34:01 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-258557: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/70858/000119312524258557/d836532dsc13ga.htm
+2026-05-16 01:34:01 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524258555/0001193125-24-258555-index.htm
+2026-05-16 01:34:02 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/60519/000119312524258555/d837380dsc13ga.htm
+2026-05-16 01:34:02 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/60519/000119312524258555/d837380dsc13ga.htm. Retrying in 2.0s...
+2026-05-16 01:34:04 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/60519/000119312524258555/d837380dsc13ga.htm
+2026-05-16 01:34:05 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/60519/000119312524258555/d837380dsc13ga.htm. Retrying in 4.0s...
+2026-05-16 01:34:09 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/60519/000119312524258555/d837380dsc13ga.htm
+2026-05-16 01:34:09 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/60519/000119312524258555/d837380dsc13ga.htm. Retrying in 6.0s...
+2026-05-16 01:34:09 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:34:09 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-258555: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/60519/000119312524258555/d837380dsc13ga.htm
+2026-05-16 01:34:09 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524226917/0001193125-24-226917-index.htm
+2026-05-16 01:34:09 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524226917/d158704dsc13ga.htm
+2026-05-16 01:34:10 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524226917/d158704dsc13ga.htm. Retrying in 2.0s...
+2026-05-16 01:34:12 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524226917/d158704dsc13ga.htm
+2026-05-16 01:34:12 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524226917/d158704dsc13ga.htm. Retrying in 4.0s...
+2026-05-16 01:34:16 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524226917/d158704dsc13ga.htm
+2026-05-16 01:34:17 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524226917/d158704dsc13ga.htm. Retrying in 6.0s...
+2026-05-16 01:34:17 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:34:17 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-226917: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524226917/d158704dsc13ga.htm
+2026-05-16 01:34:17 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524226916/0001193125-24-226916-index.htm
+2026-05-16 01:34:17 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524226916/d888586dsc13ga.htm
+2026-05-16 01:34:17 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524226916/d888586dsc13ga.htm. Retrying in 2.0s...
+2026-05-16 01:34:19 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524226916/d888586dsc13ga.htm
+2026-05-16 01:34:20 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524226916/d888586dsc13ga.htm. Retrying in 4.0s...
+2026-05-16 01:34:24 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524226916/d888586dsc13ga.htm
+2026-05-16 01:34:24 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524226916/d888586dsc13ga.htm. Retrying in 6.0s...
+2026-05-16 01:34:24 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:34:24 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-226916: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524226916/d888586dsc13ga.htm
+2026-05-16 01:34:24 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524197170/0001193125-24-197170-index.htm
+2026-05-16 01:34:25 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/927066/000119312524197170/d792254dsc13da.htm
+2026-05-16 01:34:25 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/927066/000119312524197170/d792254dsc13da.htm. Retrying in 2.0s...
+2026-05-16 01:34:27 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/927066/000119312524197170/d792254dsc13da.htm
+2026-05-16 01:34:28 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/927066/000119312524197170/d792254dsc13da.htm. Retrying in 4.0s...
+2026-05-16 01:34:32 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/927066/000119312524197170/d792254dsc13da.htm
+2026-05-16 01:34:32 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/927066/000119312524197170/d792254dsc13da.htm. Retrying in 6.0s...
+2026-05-16 01:34:32 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:34:32 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-197170: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/927066/000119312524197170/d792254dsc13da.htm
+2026-05-16 01:34:32 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524172349/0001193125-24-172349-index.htm
+2026-05-16 01:34:33 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/315090/000119312524172349/d792739dsc13da.htm
+2026-05-16 01:34:33 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/315090/000119312524172349/d792739dsc13da.htm. Retrying in 2.0s...
+2026-05-16 01:34:35 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/315090/000119312524172349/d792739dsc13da.htm
+2026-05-16 01:34:35 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/315090/000119312524172349/d792739dsc13da.htm. Retrying in 4.0s...
+2026-05-16 01:34:39 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/315090/000119312524172349/d792739dsc13da.htm
+2026-05-16 01:34:40 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/315090/000119312524172349/d792739dsc13da.htm. Retrying in 6.0s...
+2026-05-16 01:34:40 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:34:40 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-172349: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/315090/000119312524172349/d792739dsc13da.htm
+2026-05-16 01:34:40 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524089047/0001193125-24-089047-index.htm
+2026-05-16 01:34:40 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524089047/d820989dsc13ga.htm
+2026-05-16 01:34:41 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524089047/d820989dsc13ga.htm. Retrying in 2.0s...
+2026-05-16 01:34:43 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524089047/d820989dsc13ga.htm
+2026-05-16 01:34:43 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524089047/d820989dsc13ga.htm. Retrying in 4.0s...
+2026-05-16 01:34:47 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524089047/d820989dsc13ga.htm
+2026-05-16 01:34:47 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524089047/d820989dsc13ga.htm. Retrying in 6.0s...
+2026-05-16 01:34:47 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:34:47 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-089047: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524089047/d820989dsc13ga.htm
+2026-05-16 01:34:47 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524089033/0001193125-24-089033-index.htm
+2026-05-16 01:34:48 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524089033/d822830dsc13ga.htm
+2026-05-16 01:34:48 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524089033/d822830dsc13ga.htm. Retrying in 2.0s...
+2026-05-16 01:34:50 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524089033/d822830dsc13ga.htm
+2026-05-16 01:34:51 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524089033/d822830dsc13ga.htm. Retrying in 4.0s...
+2026-05-16 01:34:55 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524089033/d822830dsc13ga.htm
+2026-05-16 01:34:55 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524089033/d822830dsc13ga.htm. Retrying in 6.0s...
+2026-05-16 01:34:55 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:34:55 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-089033: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524089033/d822830dsc13ga.htm
+2026-05-16 01:34:55 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524038549/0001193125-24-038549-index.htm
+2026-05-16 01:34:56 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/927066/000119312524038549/d754035dsc13da.htm
+2026-05-16 01:34:56 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/927066/000119312524038549/d754035dsc13da.htm. Retrying in 2.0s...
+2026-05-16 01:34:58 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/927066/000119312524038549/d754035dsc13da.htm
+2026-05-16 01:34:59 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/927066/000119312524038549/d754035dsc13da.htm. Retrying in 4.0s...
+2026-05-16 01:35:03 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/927066/000119312524038549/d754035dsc13da.htm
+2026-05-16 01:35:03 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/927066/000119312524038549/d754035dsc13da.htm. Retrying in 6.0s...
+2026-05-16 01:35:03 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:35:03 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-038549: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/927066/000119312524038549/d754035dsc13da.htm
+2026-05-16 01:35:03 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036540/0001193125-24-036540-index.htm
+2026-05-16 01:35:04 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524036540/d107507dsc13g.htm
+2026-05-16 01:35:04 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524036540/d107507dsc13g.htm. Retrying in 2.0s...
+2026-05-16 01:35:06 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524036540/d107507dsc13g.htm
+2026-05-16 01:35:06 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524036540/d107507dsc13g.htm. Retrying in 4.0s...
+2026-05-16 01:35:10 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524036540/d107507dsc13g.htm
+2026-05-16 01:35:11 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524036540/d107507dsc13g.htm. Retrying in 6.0s...
+2026-05-16 01:35:11 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:35:11 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-036540: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524036540/d107507dsc13g.htm
+2026-05-16 01:35:11 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036510/0001193125-24-036510-index.htm
+2026-05-16 01:35:11 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524036510/d107111dsc13g.htm
+2026-05-16 01:35:12 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524036510/d107111dsc13g.htm. Retrying in 2.0s...
+2026-05-16 01:35:14 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524036510/d107111dsc13g.htm
+2026-05-16 01:35:14 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524036510/d107111dsc13g.htm. Retrying in 4.0s...
+2026-05-16 01:35:18 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524036510/d107111dsc13g.htm
+2026-05-16 01:35:19 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524036510/d107111dsc13g.htm. Retrying in 6.0s...
+2026-05-16 01:35:19 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:35:19 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-036510: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524036510/d107111dsc13g.htm
+2026-05-16 01:35:19 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036487/0001193125-24-036487-index.htm
+2026-05-16 01:35:19 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/93410/000119312524036487/d756261dsc13ga.htm
+2026-05-16 01:35:20 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/93410/000119312524036487/d756261dsc13ga.htm. Retrying in 2.0s...
+2026-05-16 01:35:22 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/93410/000119312524036487/d756261dsc13ga.htm
+2026-05-16 01:35:22 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/93410/000119312524036487/d756261dsc13ga.htm. Retrying in 4.0s...
+2026-05-16 01:35:26 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/93410/000119312524036487/d756261dsc13ga.htm
+2026-05-16 01:35:27 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/93410/000119312524036487/d756261dsc13ga.htm. Retrying in 6.0s...
+2026-05-16 01:35:27 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:35:27 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-036487: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/93410/000119312524036487/d756261dsc13ga.htm
+2026-05-16 01:35:27 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036472/0001193125-24-036472-index.htm
+2026-05-16 01:35:27 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/47217/000119312524036472/d724468dsc13ga.htm
+2026-05-16 01:35:28 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/47217/000119312524036472/d724468dsc13ga.htm. Retrying in 2.0s...
+2026-05-16 01:35:30 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/47217/000119312524036472/d724468dsc13ga.htm
+2026-05-16 01:35:30 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/47217/000119312524036472/d724468dsc13ga.htm. Retrying in 4.0s...
+2026-05-16 01:35:34 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/47217/000119312524036472/d724468dsc13ga.htm
+2026-05-16 01:35:34 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/47217/000119312524036472/d724468dsc13ga.htm. Retrying in 6.0s...
+2026-05-16 01:35:34 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:35:34 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-036472: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/47217/000119312524036472/d724468dsc13ga.htm
+2026-05-16 01:35:34 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036431/0001193125-24-036431-index.htm
+2026-05-16 01:35:35 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/320193/000119312524036431/d751537dsc13ga.htm
+2026-05-16 01:35:35 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/320193/000119312524036431/d751537dsc13ga.htm. Retrying in 2.0s...
+2026-05-16 01:35:37 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/320193/000119312524036431/d751537dsc13ga.htm
+2026-05-16 01:35:38 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/320193/000119312524036431/d751537dsc13ga.htm. Retrying in 4.0s...
+2026-05-16 01:35:42 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/320193/000119312524036431/d751537dsc13ga.htm
+2026-05-16 01:35:42 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/320193/000119312524036431/d751537dsc13ga.htm. Retrying in 6.0s...
+2026-05-16 01:35:42 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:35:42 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-036431: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/320193/000119312524036431/d751537dsc13ga.htm
+2026-05-16 01:35:42 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036425/0001193125-24-036425-index.htm
+2026-05-16 01:35:43 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036425/d719287dsc13ga.htm
+2026-05-16 01:35:43 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036425/d719287dsc13ga.htm. Retrying in 2.0s...
+2026-05-16 01:35:45 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036425/d719287dsc13ga.htm
+2026-05-16 01:35:46 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036425/d719287dsc13ga.htm. Retrying in 4.0s...
+2026-05-16 01:35:50 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036425/d719287dsc13ga.htm
+2026-05-16 01:35:50 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036425/d719287dsc13ga.htm. Retrying in 6.0s...
+2026-05-16 01:35:50 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:35:50 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-036425: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036425/d719287dsc13ga.htm
+2026-05-16 01:35:50 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036409/0001193125-24-036409-index.htm
+2026-05-16 01:35:51 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/40729/000119312524036409/d544735dsc13ga.htm
+2026-05-16 01:35:51 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/40729/000119312524036409/d544735dsc13ga.htm. Retrying in 2.0s...
+2026-05-16 01:35:53 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/40729/000119312524036409/d544735dsc13ga.htm
+2026-05-16 01:35:54 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/40729/000119312524036409/d544735dsc13ga.htm. Retrying in 4.0s...
+2026-05-16 01:35:58 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/40729/000119312524036409/d544735dsc13ga.htm
+2026-05-16 01:35:58 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/40729/000119312524036409/d544735dsc13ga.htm. Retrying in 6.0s...
+2026-05-16 01:35:58 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:35:58 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-036409: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/40729/000119312524036409/d544735dsc13ga.htm
+2026-05-16 01:35:58 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036390/0001193125-24-036390-index.htm
+2026-05-16 01:35:59 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036390/d787968dsc13ga.htm
+2026-05-16 01:35:59 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036390/d787968dsc13ga.htm. Retrying in 2.0s...
+2026-05-16 01:36:01 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036390/d787968dsc13ga.htm
+2026-05-16 01:36:01 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036390/d787968dsc13ga.htm. Retrying in 4.0s...
+2026-05-16 01:36:05 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036390/d787968dsc13ga.htm
+2026-05-16 01:36:06 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036390/d787968dsc13ga.htm. Retrying in 6.0s...
+2026-05-16 01:36:06 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:36:06 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-036390: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036390/d787968dsc13ga.htm
+2026-05-16 01:36:06 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036389/0001193125-24-036389-index.htm
+2026-05-16 01:36:07 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036389/d748369dsc13ga.htm
+2026-05-16 01:36:07 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036389/d748369dsc13ga.htm. Retrying in 2.0s...
+2026-05-16 01:36:09 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036389/d748369dsc13ga.htm
+2026-05-16 01:36:10 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036389/d748369dsc13ga.htm. Retrying in 4.0s...
+2026-05-16 01:36:14 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036389/d748369dsc13ga.htm
+2026-05-16 01:36:14 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036389/d748369dsc13ga.htm. Retrying in 6.0s...
+2026-05-16 01:36:14 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:36:14 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-036389: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036389/d748369dsc13ga.htm
+2026-05-16 01:36:14 | INFO     | __main__:203 — ============================================================
+2026-05-16 01:36:14 | INFO     | __main__:204 — Ingestion complete for BERKSHIRE HATHAWAY INC: 0 holdings, 0 filings, 0 signals
+2026-05-16 01:37:50 | INFO     | database.connection:48 — MySQL connection pool created — host: localhost, db: sec_intelligence
+2026-05-16 01:37:51 | INFO     | __main__:84 — ============================================================
+2026-05-16 01:37:51 | INFO     | __main__:85 — Starting ingestion for CIK: 1067983
+2026-05-16 01:37:51 | DEBUG    | ingestion.edgar_client:40 — Fetching submissions: https://data.sec.gov/submissions/CIK0001067983.json
+2026-05-16 01:37:52 | INFO     | __main__:93 — Fund already in DB: BERKSHIRE HATHAWAY INC (id=1)
+2026-05-16 01:37:52 | DEBUG    | ingestion.edgar_client:40 — Fetching submissions: https://data.sec.gov/submissions/CIK0001067983.json
+2026-05-16 01:37:52 | INFO     | ingestion.edgar_client:169 — Found 8 13F filings for CIK 1067983 (requested 8)
+2026-05-16 01:37:52 | INFO     | __main__:105 — Processing 8 13F filings for BERKSHIRE HATHAWAY INC
+2026-05-16 01:37:52 | INFO     | __main__:118 — Filing 0001193125-26-054580 already processed — skipping
+2026-05-16 01:37:52 | INFO     | __main__:118 — Filing 0001193125-25-282901 already processed — skipping
+2026-05-16 01:37:52 | INFO     | __main__:118 — Filing 0000950123-25-008361 already processed — skipping
+2026-05-16 01:37:52 | INFO     | __main__:118 — Filing 0000950123-25-008343 already processed — skipping
+2026-05-16 01:37:52 | INFO     | __main__:118 — Filing 0000950123-25-005701 already processed — skipping
+2026-05-16 01:37:52 | INFO     | __main__:118 — Filing 0000950123-25-002701 already processed — skipping
+2026-05-16 01:37:52 | INFO     | __main__:118 — Filing 0000950123-24-011775 already processed — skipping
+2026-05-16 01:37:52 | INFO     | __main__:118 — Filing 0000950123-24-008740 already processed — skipping
+2026-05-16 01:37:52 | DEBUG    | ingestion.edgar_client:40 — Fetching submissions: https://data.sec.gov/submissions/CIK0001067983.json
+2026-05-16 01:37:53 | INFO     | ingestion.edgar_client:200 — Found 20 13G/13D filings for CIK 1067983
+2026-05-16 01:37:53 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524265100/0001193125-24-265100-index.htm
+2026-05-16 01:37:54 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/315090/000119312524265100/d34884dsc13da.htm
+2026-05-16 01:37:54 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/315090/000119312524265100/d34884dsc13da.htm. Retrying in 2.0s...
+2026-05-16 01:37:56 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/315090/000119312524265100/d34884dsc13da.htm
+2026-05-16 01:37:56 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/315090/000119312524265100/d34884dsc13da.htm. Retrying in 4.0s...
+2026-05-16 01:38:00 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/315090/000119312524265100/d34884dsc13da.htm
+2026-05-16 01:38:01 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/315090/000119312524265100/d34884dsc13da.htm. Retrying in 6.0s...
+2026-05-16 01:38:01 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:38:01 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-265100: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/315090/000119312524265100/d34884dsc13da.htm
+2026-05-16 01:38:01 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524258561/0001193125-24-258561-index.htm
+2026-05-16 01:38:02 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/896159/000119312524258561/d49764dsc13g.htm
+2026-05-16 01:38:02 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/896159/000119312524258561/d49764dsc13g.htm. Retrying in 2.0s...
+2026-05-16 01:38:04 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/896159/000119312524258561/d49764dsc13g.htm
+2026-05-16 01:38:04 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/896159/000119312524258561/d49764dsc13g.htm. Retrying in 4.0s...
+2026-05-16 01:38:08 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/896159/000119312524258561/d49764dsc13g.htm
+2026-05-16 01:38:09 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/896159/000119312524258561/d49764dsc13g.htm. Retrying in 6.0s...
+2026-05-16 01:38:09 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:38:09 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-258561: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/896159/000119312524258561/d49764dsc13g.htm
+2026-05-16 01:38:09 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524258557/0001193125-24-258557-index.htm
+2026-05-16 01:38:09 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/70858/000119312524258557/d836532dsc13ga.htm
+2026-05-16 01:38:10 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/70858/000119312524258557/d836532dsc13ga.htm. Retrying in 2.0s...
+2026-05-16 01:38:12 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/70858/000119312524258557/d836532dsc13ga.htm
+2026-05-16 01:38:12 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/70858/000119312524258557/d836532dsc13ga.htm. Retrying in 4.0s...
+2026-05-16 01:38:16 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/70858/000119312524258557/d836532dsc13ga.htm
+2026-05-16 01:38:16 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/70858/000119312524258557/d836532dsc13ga.htm. Retrying in 6.0s...
+2026-05-16 01:38:16 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:38:16 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-258557: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/70858/000119312524258557/d836532dsc13ga.htm
+2026-05-16 01:38:16 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524258555/0001193125-24-258555-index.htm
+2026-05-16 01:38:17 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/60519/000119312524258555/d837380dsc13ga.htm
+2026-05-16 01:38:17 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/60519/000119312524258555/d837380dsc13ga.htm. Retrying in 2.0s...
+2026-05-16 01:38:19 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/60519/000119312524258555/d837380dsc13ga.htm
+2026-05-16 01:38:20 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/60519/000119312524258555/d837380dsc13ga.htm. Retrying in 4.0s...
+2026-05-16 01:38:24 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/60519/000119312524258555/d837380dsc13ga.htm
+2026-05-16 01:38:24 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/60519/000119312524258555/d837380dsc13ga.htm. Retrying in 6.0s...
+2026-05-16 01:38:24 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:38:24 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-258555: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/60519/000119312524258555/d837380dsc13ga.htm
+2026-05-16 01:38:24 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524226917/0001193125-24-226917-index.htm
+2026-05-16 01:38:24 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524226917/d158704dsc13ga.htm
+2026-05-16 01:38:25 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524226917/d158704dsc13ga.htm. Retrying in 2.0s...
+2026-05-16 01:38:27 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524226917/d158704dsc13ga.htm
+2026-05-16 01:38:27 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524226917/d158704dsc13ga.htm. Retrying in 4.0s...
+2026-05-16 01:38:31 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524226917/d158704dsc13ga.htm
+2026-05-16 01:38:32 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524226917/d158704dsc13ga.htm. Retrying in 6.0s...
+2026-05-16 01:38:32 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:38:32 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-226917: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524226917/d158704dsc13ga.htm
+2026-05-16 01:38:32 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524226916/0001193125-24-226916-index.htm
+2026-05-16 01:38:32 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524226916/d888586dsc13ga.htm
+2026-05-16 01:38:32 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524226916/d888586dsc13ga.htm. Retrying in 2.0s...
+2026-05-16 01:38:34 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524226916/d888586dsc13ga.htm
+2026-05-16 01:38:35 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524226916/d888586dsc13ga.htm. Retrying in 4.0s...
+2026-05-16 01:38:39 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524226916/d888586dsc13ga.htm
+2026-05-16 01:38:39 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524226916/d888586dsc13ga.htm. Retrying in 6.0s...
+2026-05-16 01:38:39 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:38:39 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-226916: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524226916/d888586dsc13ga.htm
+2026-05-16 01:38:39 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524197170/0001193125-24-197170-index.htm
+2026-05-16 01:38:40 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/927066/000119312524197170/d792254dsc13da.htm
+2026-05-16 01:38:40 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/927066/000119312524197170/d792254dsc13da.htm. Retrying in 2.0s...
+2026-05-16 01:38:42 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/927066/000119312524197170/d792254dsc13da.htm
+2026-05-16 01:38:42 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/927066/000119312524197170/d792254dsc13da.htm. Retrying in 4.0s...
+2026-05-16 01:38:46 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/927066/000119312524197170/d792254dsc13da.htm
+2026-05-16 01:38:47 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/927066/000119312524197170/d792254dsc13da.htm. Retrying in 6.0s...
+2026-05-16 01:38:47 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:38:47 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-197170: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/927066/000119312524197170/d792254dsc13da.htm
+2026-05-16 01:38:47 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524172349/0001193125-24-172349-index.htm
+2026-05-16 01:38:47 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/315090/000119312524172349/d792739dsc13da.htm
+2026-05-16 01:38:47 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/315090/000119312524172349/d792739dsc13da.htm. Retrying in 2.0s...
+2026-05-16 01:38:49 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/315090/000119312524172349/d792739dsc13da.htm
+2026-05-16 01:38:50 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/315090/000119312524172349/d792739dsc13da.htm. Retrying in 4.0s...
+2026-05-16 01:38:54 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/315090/000119312524172349/d792739dsc13da.htm
+2026-05-16 01:38:54 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/315090/000119312524172349/d792739dsc13da.htm. Retrying in 6.0s...
+2026-05-16 01:38:54 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:38:54 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-172349: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/315090/000119312524172349/d792739dsc13da.htm
+2026-05-16 01:38:54 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524089047/0001193125-24-089047-index.htm
+2026-05-16 01:38:55 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524089047/d820989dsc13ga.htm
+2026-05-16 01:38:55 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524089047/d820989dsc13ga.htm. Retrying in 2.0s...
+2026-05-16 01:38:57 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524089047/d820989dsc13ga.htm
+2026-05-16 01:38:58 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524089047/d820989dsc13ga.htm. Retrying in 4.0s...
+2026-05-16 01:39:02 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524089047/d820989dsc13ga.htm
+2026-05-16 01:39:02 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524089047/d820989dsc13ga.htm. Retrying in 6.0s...
+2026-05-16 01:39:02 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:39:02 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-089047: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524089047/d820989dsc13ga.htm
+2026-05-16 01:39:02 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524089033/0001193125-24-089033-index.htm
+2026-05-16 01:39:02 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524089033/d822830dsc13ga.htm
+2026-05-16 01:39:03 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524089033/d822830dsc13ga.htm. Retrying in 2.0s...
+2026-05-16 01:39:05 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524089033/d822830dsc13ga.htm
+2026-05-16 01:39:05 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524089033/d822830dsc13ga.htm. Retrying in 4.0s...
+2026-05-16 01:39:09 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524089033/d822830dsc13ga.htm
+2026-05-16 01:39:10 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524089033/d822830dsc13ga.htm. Retrying in 6.0s...
+2026-05-16 01:39:10 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:39:10 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-089033: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524089033/d822830dsc13ga.htm
+2026-05-16 01:39:10 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524038549/0001193125-24-038549-index.htm
+2026-05-16 01:39:10 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/927066/000119312524038549/d754035dsc13da.htm
+2026-05-16 01:39:11 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/927066/000119312524038549/d754035dsc13da.htm. Retrying in 2.0s...
+2026-05-16 01:39:13 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/927066/000119312524038549/d754035dsc13da.htm
+2026-05-16 01:39:13 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/927066/000119312524038549/d754035dsc13da.htm. Retrying in 4.0s...
+2026-05-16 01:39:17 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/927066/000119312524038549/d754035dsc13da.htm
+2026-05-16 01:39:17 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/927066/000119312524038549/d754035dsc13da.htm. Retrying in 6.0s...
+2026-05-16 01:39:17 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:39:17 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-038549: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/927066/000119312524038549/d754035dsc13da.htm
+2026-05-16 01:39:17 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036540/0001193125-24-036540-index.htm
+2026-05-16 01:39:18 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524036540/d107507dsc13g.htm
+2026-05-16 01:39:19 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524036540/d107507dsc13g.htm. Retrying in 2.0s...
+2026-05-16 01:39:21 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524036540/d107507dsc13g.htm
+2026-05-16 01:39:21 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524036540/d107507dsc13g.htm. Retrying in 4.0s...
+2026-05-16 01:39:25 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524036540/d107507dsc13g.htm
+2026-05-16 01:39:25 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524036540/d107507dsc13g.htm. Retrying in 6.0s...
+2026-05-16 01:39:25 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:39:25 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-036540: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524036540/d107507dsc13g.htm
+2026-05-16 01:39:25 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036510/0001193125-24-036510-index.htm
+2026-05-16 01:39:26 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524036510/d107111dsc13g.htm
+2026-05-16 01:39:26 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524036510/d107111dsc13g.htm. Retrying in 2.0s...
+2026-05-16 01:39:28 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524036510/d107111dsc13g.htm
+2026-05-16 01:39:29 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524036510/d107111dsc13g.htm. Retrying in 4.0s...
+2026-05-16 01:39:33 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/869614/000119312524036510/d107111dsc13g.htm
+2026-05-16 01:39:33 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524036510/d107111dsc13g.htm. Retrying in 6.0s...
+2026-05-16 01:39:33 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:39:33 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-036510: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/869614/000119312524036510/d107111dsc13g.htm
+2026-05-16 01:39:33 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036487/0001193125-24-036487-index.htm
+2026-05-16 01:39:34 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/93410/000119312524036487/d756261dsc13ga.htm
+2026-05-16 01:39:34 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/93410/000119312524036487/d756261dsc13ga.htm. Retrying in 2.0s...
+2026-05-16 01:39:36 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/93410/000119312524036487/d756261dsc13ga.htm
+2026-05-16 01:39:36 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/93410/000119312524036487/d756261dsc13ga.htm. Retrying in 4.0s...
+2026-05-16 01:39:40 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/93410/000119312524036487/d756261dsc13ga.htm
+2026-05-16 01:39:41 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/93410/000119312524036487/d756261dsc13ga.htm. Retrying in 6.0s...
+2026-05-16 01:39:41 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:39:41 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-036487: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/93410/000119312524036487/d756261dsc13ga.htm
+2026-05-16 01:39:41 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036472/0001193125-24-036472-index.htm
+2026-05-16 01:39:41 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/47217/000119312524036472/d724468dsc13ga.htm
+2026-05-16 01:39:41 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/47217/000119312524036472/d724468dsc13ga.htm. Retrying in 2.0s...
+2026-05-16 01:39:43 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/47217/000119312524036472/d724468dsc13ga.htm
+2026-05-16 01:39:44 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/47217/000119312524036472/d724468dsc13ga.htm. Retrying in 4.0s...
+2026-05-16 01:39:48 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/47217/000119312524036472/d724468dsc13ga.htm
+2026-05-16 01:39:48 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/47217/000119312524036472/d724468dsc13ga.htm. Retrying in 6.0s...
+2026-05-16 01:39:48 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:39:48 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-036472: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/47217/000119312524036472/d724468dsc13ga.htm
+2026-05-16 01:39:48 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036431/0001193125-24-036431-index.htm
+2026-05-16 01:39:48 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/320193/000119312524036431/d751537dsc13ga.htm
+2026-05-16 01:39:49 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/320193/000119312524036431/d751537dsc13ga.htm. Retrying in 2.0s...
+2026-05-16 01:39:51 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/320193/000119312524036431/d751537dsc13ga.htm
+2026-05-16 01:39:51 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/320193/000119312524036431/d751537dsc13ga.htm. Retrying in 4.0s...
+2026-05-16 01:39:55 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/320193/000119312524036431/d751537dsc13ga.htm
+2026-05-16 01:39:55 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/320193/000119312524036431/d751537dsc13ga.htm. Retrying in 6.0s...
+2026-05-16 01:39:55 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:39:55 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-036431: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/320193/000119312524036431/d751537dsc13ga.htm
+2026-05-16 01:39:55 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036425/0001193125-24-036425-index.htm
+2026-05-16 01:39:56 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036425/d719287dsc13ga.htm
+2026-05-16 01:39:56 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036425/d719287dsc13ga.htm. Retrying in 2.0s...
+2026-05-16 01:39:58 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036425/d719287dsc13ga.htm
+2026-05-16 01:39:58 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036425/d719287dsc13ga.htm. Retrying in 4.0s...
+2026-05-16 01:40:02 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036425/d719287dsc13ga.htm
+2026-05-16 01:40:03 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036425/d719287dsc13ga.htm. Retrying in 6.0s...
+2026-05-16 01:40:03 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:40:03 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-036425: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036425/d719287dsc13ga.htm
+2026-05-16 01:40:03 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036409/0001193125-24-036409-index.htm
+2026-05-16 01:40:03 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/40729/000119312524036409/d544735dsc13ga.htm
+2026-05-16 01:40:03 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/40729/000119312524036409/d544735dsc13ga.htm. Retrying in 2.0s...
+2026-05-16 01:40:05 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/40729/000119312524036409/d544735dsc13ga.htm
+2026-05-16 01:40:06 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/40729/000119312524036409/d544735dsc13ga.htm. Retrying in 4.0s...
+2026-05-16 01:40:15 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/40729/000119312524036409/d544735dsc13ga.htm
+2026-05-16 01:40:16 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/40729/000119312524036409/d544735dsc13ga.htm. Retrying in 6.0s...
+2026-05-16 01:40:16 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:40:16 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-036409: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/40729/000119312524036409/d544735dsc13ga.htm
+2026-05-16 01:40:16 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036390/0001193125-24-036390-index.htm
+2026-05-16 01:40:16 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036390/d787968dsc13ga.htm
+2026-05-16 01:40:17 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036390/d787968dsc13ga.htm. Retrying in 2.0s...
+2026-05-16 01:40:19 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036390/d787968dsc13ga.htm
+2026-05-16 01:40:19 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036390/d787968dsc13ga.htm. Retrying in 4.0s...
+2026-05-16 01:40:23 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036390/d787968dsc13ga.htm
+2026-05-16 01:40:23 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036390/d787968dsc13ga.htm. Retrying in 6.0s...
+2026-05-16 01:40:23 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:40:23 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-036390: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036390/d787968dsc13ga.htm
+2026-05-16 01:40:23 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036389/0001193125-24-036389-index.htm
+2026-05-16 01:40:24 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036389/d748369dsc13ga.htm
+2026-05-16 01:40:25 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036389/d748369dsc13ga.htm. Retrying in 2.0s...
+2026-05-16 01:40:27 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036389/d748369dsc13ga.htm
+2026-05-16 01:40:27 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036389/d748369dsc13ga.htm. Retrying in 4.0s...
+2026-05-16 01:40:31 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036389/d748369dsc13ga.htm
+2026-05-16 01:40:31 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036389/d748369dsc13ga.htm. Retrying in 6.0s...
+2026-05-16 01:40:31 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:40:31 | DEBUG    | __main__:201 — Skipping ownership filing 0001193125-24-036389: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312524036389/d748369dsc13ga.htm
+2026-05-16 01:40:31 | INFO     | __main__:203 — ============================================================
+2026-05-16 01:40:31 | INFO     | __main__:204 — Ingestion complete for BERKSHIRE HATHAWAY INC: 0 holdings, 0 filings, 0 signals
+2026-05-16 01:41:39 | DEBUG    | ingestion.edgar_client:40 — Fetching submissions: https://data.sec.gov/submissions/CIK0001067983.json
+2026-05-16 01:41:40 | INFO     | ingestion.edgar_client:169 — Found 1 13F filings for CIK 1067983 (requested 1)
+2026-05-16 01:41:40 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/0001193125-26-226661-index.htm
+2026-05-16 01:41:41 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/primary_doc.xml
+2026-05-16 01:41:41 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/primary_doc.xml. Retrying in 2.0s...
+2026-05-16 01:41:43 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/primary_doc.xml
+2026-05-16 01:41:44 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/primary_doc.xml. Retrying in 4.0s...
+2026-05-16 01:41:48 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/primary_doc.xml
+2026-05-16 01:41:48 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/primary_doc.xml. Retrying in 6.0s...
+2026-05-16 01:41:48 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:42:46 | DEBUG    | ingestion.edgar_client:40 — Fetching submissions: https://data.sec.gov/submissions/CIK0001067983.json
+2026-05-16 01:42:46 | INFO     | ingestion.edgar_client:169 — Found 1 13F filings for CIK 1067983 (requested 1)
+2026-05-16 01:42:46 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/0001193125-26-226661-index.htm
+2026-05-16 01:44:22 | DEBUG    | ingestion.edgar_client:40 — Fetching submissions: https://data.sec.gov/submissions/CIK0001067983.json
+2026-05-16 01:44:23 | INFO     | ingestion.edgar_client:169 — Found 1 13F filings for CIK 1067983 (requested 1)
+2026-05-16 01:44:23 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/0001193125-26-226661-index.htm
+2026-05-16 01:44:23 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/primary_doc.xml
+2026-05-16 01:44:24 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/primary_doc.xml. Retrying in 2.0s...
+2026-05-16 01:44:26 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/primary_doc.xml
+2026-05-16 01:44:26 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/primary_doc.xml. Retrying in 4.0s...
+2026-05-16 01:44:30 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/primary_doc.xml
+2026-05-16 01:44:31 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/primary_doc.xml. Retrying in 6.0s...
+2026-05-16 01:44:31 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:45:47 | DEBUG    | ingestion.edgar_client:40 — Fetching submissions: https://data.sec.gov/submissions/CIK0001067983.json
+2026-05-16 01:45:47 | INFO     | ingestion.edgar_client:169 — Found 1 13F filings for CIK 1067983 (requested 1)
+2026-05-16 01:45:47 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/0001193125-26-226661-index.htm
+2026-05-16 01:45:48 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/primary_doc.xml
+2026-05-16 01:45:48 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/primary_doc.xml. Retrying in 2.0s...
+2026-05-16 01:45:50 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/primary_doc.xml
+2026-05-16 01:45:50 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/primary_doc.xml. Retrying in 4.0s...
+2026-05-16 01:45:54 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/primary_doc.xml
+2026-05-16 01:45:55 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/primary_doc.xml. Retrying in 6.0s...
+2026-05-16 01:45:55 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 01:59:51 | DEBUG    | ingestion.edgar_client:40 — Fetching submissions: https://data.sec.gov/submissions/CIK0001067983.json
+2026-05-16 01:59:51 | INFO     | ingestion.edgar_client:169 — Found 1 13F filings for CIK 1067983 (requested 1)
+2026-05-16 01:59:51 | DEBUG    | ingestion.edgar_client:98 — Fetching filing index: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/0001193125-26-226661-index.htm
+2026-05-16 01:59:53 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/primary_doc.xml
+2026-05-16 01:59:53 | WARNING  | utils.helpers:49 — Attempt 1/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/primary_doc.xml. Retrying in 2.0s...
+2026-05-16 01:59:55 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/primary_doc.xml
+2026-05-16 01:59:56 | WARNING  | utils.helpers:49 — Attempt 2/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/primary_doc.xml. Retrying in 4.0s...
+2026-05-16 02:00:00 | DEBUG    | ingestion.edgar_client:126 — Downloading filing document: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/primary_doc.xml
+2026-05-16 02:00:00 | WARNING  | utils.helpers:49 — Attempt 3/3 failed for get_filing_document: 404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/primary_doc.xml. Retrying in 6.0s...
+2026-05-16 02:00:00 | ERROR    | utils.helpers:54 — All 3 attempts failed for get_filing_document
+2026-05-16 02:46:32 | INFO     | ingestion.edgar_client:66 — Found 1 13F filings for CIK 1067983
+2026-05-16 02:46:33 | INFO     | ingestion.parser_13f:74 — Parsing 13F for fund_id=1 quarter=Q4-2025: 0 positions found
+2026-05-16 02:46:33 | INFO     | ingestion.parser_13f:88 — Successfully parsed 0/0 holdings
+2026-05-16 02:48:29 | INFO     | ingestion.edgar_client:66 — Found 1 13F filings for CIK 1067983
+2026-05-16 02:50:27 | INFO     | ingestion.edgar_client:66 — Found 1 13F filings for CIK 1067983
+2026-05-16 02:50:27 | INFO     | ingestion.parser_13f:74 — Parsing 13F for fund_id=1 quarter=Q4-2025: 0 positions found
+2026-05-16 02:50:27 | INFO     | ingestion.parser_13f:88 — Successfully parsed 0/0 holdings
+2026-05-16 03:01:16 | INFO     | ingestion.edgar_client:66 — Found 1 13F filings for CIK 1067983
+2026-05-16 03:05:09 | INFO     | ingestion.parser_13f:74 — Parsing 13F for fund_id=1 quarter=Q1-2026: 90 positions found
+2026-05-16 03:05:09 | INFO     | ingestion.parser_13f:88 — Successfully parsed 90/90 holdings
+2026-05-16 03:08:15 | INFO     | database.connection:48 — MySQL connection pool created — host: localhost, db: sec_intelligence
+2026-05-16 03:09:00 | INFO     | processing.holdings_processor:130 — Inserted 29 new securities
+2026-05-16 03:09:00 | INFO     | processing.holdings_processor:87 — Stored 151 holdings for filing_id=17 fund_id=1
+2026-05-16 03:10:06 | INFO     | processing.qoq_analyzer:38 — Running QoQ analysis for fund_id=1: Q1-2026 vs Q4-2025
+2026-05-16 03:10:06 | INFO     | processing.qoq_analyzer:53 — QoQ complete for fund_id=1 Q1-2026: 29 changes (29 new, 0 closed, 0 increased, 0 decreased)
+2026-05-16 03:12:38 | INFO     | reports.excel_generator:76 — Generating Excel report for Berkshire Hathaway Inc Q1-2026
+2026-05-16 03:12:39 | INFO     | reports.excel_generator:100 — Report saved: /Users/thotasunil/Documents/sec_intelligence_platform/output/excel/Berkshire_Hathaway_Inc_Q1-2026_Report_20260516.xlsx
+2026-05-16 03:18:04 | INFO     | database.connection:48 — MySQL connection pool created — host: localhost, db: sec_intelligence
+2026-05-16 03:30:07 | INFO     | database.connection:48 — MySQL connection pool created — host: localhost, db: sec_intelligence
